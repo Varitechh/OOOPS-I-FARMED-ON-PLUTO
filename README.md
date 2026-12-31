@@ -46,4 +46,6 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 Made by a student team. Code and Unity UI by [Emir Var](https://emirvar.com).
 
+Audio is a mix of our own recordings, free sounds and AI-generated sounds. AI tools also helped with the code in v1.1.
+
 Built with Unity. This repository holds the playable builds, not the source code. The game is free to play; all rights reserved.
